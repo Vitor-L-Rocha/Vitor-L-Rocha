@@ -8,7 +8,7 @@ I'm a **Computer Engineering undergraduate at UFPB** and a software research and
 
 📍 João Pessoa, PB, Brazil · 💬 Native Portuguese and advanced English
 
-[Email](mailto:vitorlirarocha@gmail.com) · [Repositories](https://github.com/Vitor-L-Rocha?tab=repositories)
+[Email](mailto:vitorlirarocha@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vitor-lira-rocha-506a65366/) · [Repositories](https://github.com/Vitor-L-Rocha?tab=repositories)
 
 ## What I bring to the table
 
@@ -61,4 +61,4 @@ I'm a **Computer Engineering undergraduate at UFPB** and a software research and
 
 **Let's connect.** I'm happy to talk about backend development, data, AI agents, and technology applied to energy.
 
-[vitorlirarocha@gmail.com](mailto:vitorlirarocha@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vitor-lira-rocha-506a65366/) · [vitorlirarocha@gmail.com](mailto:vitorlirarocha@gmail.com)
