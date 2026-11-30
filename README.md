@@ -1,47 +1,38 @@
-<p align="right"><strong>Português</strong> · <a href="README.en.md">English</a></p>
+<img src="assets/header.svg" width="100%" alt="Vitor Lira Rocha — Backend, AI and data. Computer Engineering, UFPB. João Pessoa, Brazil." />
 
-<img src="assets/header.svg" width="100%" alt="Vitor Lira Rocha — Backend, IA e dados. Engenharia da Computação, UFPB. João Pessoa, Brasil." />
+# Hi, I'm Vitor 👋
 
-# Oi, eu sou o Vitor 👋
+**I build Python APIs, turn raw data into useful information, and apply machine learning to engineering problems.**
 
-**Desenvolvo APIs, trabalho com dados e exploro sistemas de IA que ajudam a resolver problemas reais.**
+I'm a **Computer Engineering undergraduate at UFPB** and a software research and development scholarship holder at **CEAR/UFPB · EMBRAPII Unit**. My work combines backend development, geospatial data processing, and applied AI, with hands-on experience in the energy sector.
 
-Sou graduando em **Engenharia da Computação na UFPB** e bolsista de pesquisa e desenvolvimento de software no **CEAR/UFPB · Unidade EMBRAPII**. Minha experiência passa por backend, dados geoespaciais e machine learning aplicado ao setor de energia. Também tenho interesse em agentes de IA e automação de fluxos de trabalho.
+📍 João Pessoa, PB, Brazil · 💬 Native Portuguese and advanced English
 
-📍 João Pessoa, PB, Brasil · 💬 Português nativo e inglês avançado
+[Email](mailto:vitorlirarocha@gmail.com) · [Repositories](https://github.com/Vitor-L-Rocha?tab=repositories)
 
-[Vamos conversar](mailto:vitorlirarocha@gmail.com) · [Meus repositórios](https://github.com/Vitor-L-Rocha?tab=repositories)
+## What I bring to the table
 
-## O que venho construindo
+### Backend development
+- Develop APIs and application features with **Python, FastAPI, and SQLAlchemy**.
+- Work with **SQL and PostgreSQL**, including **PostGIS** for geospatial information.
+- Connect external data sources and automate data processing and reporting workflows.
 
-### 🧠 Basho · IA para organizar a pesquisa e a inovação
+### Data processing and analysis
+- Collect, clean, transform, and analyze technical datasets with **Pandas and NumPy**.
+- Work with **time series, climate data, and geospatial datasets**, including NetCDF-to-CSV conversion.
+- Turn analysis into **maps, charts, indicators, and automated reports**.
 
-Cocriei, em uma equipe de três pessoas no **Converge Challenge by TAKO**, um protótipo de plataforma multiagente para gestão de PD&I. O projeto conecta automação, rastreabilidade de evidências e apoio à documentação da Lei do Bem, com arquitetura concebida para integrar GitHub, Notion e Google Drive.
+### Applied AI and automation
+- Apply **machine learning** to energy data, with experience using **TensorFlow/Keras and OpenCV**.
+- Explore **AI agents and multi-agent workflows** for research and innovation management.
+- Design automation around **integrations, evidence traceability, and documentation**.
 
-`Agentes de IA` `Automação` `Rastreabilidade` `Integrações`
+### Development tools and infrastructure
+- Organize application services with **Docker Compose and Nginx**.
+- Use **Git/GitHub and Linux** in development workflows.
+- Bring a Computer Engineering foundation in **C, C++, JavaScript, and Verilog/SystemVerilog**.
 
-[Explorar o Basho ↗](https://github.com/basho-team/Basho)
-
-### 🌬️ ERA5 Data Collection · Dados climáticos para análise
-
-Scripts em Python para coletar e organizar dados de reanálise do **ERA5 / Copernicus**. Inclui coleta de séries temporais, extração de dados históricos e conversão de arquivos NetCDF para CSV, preparando os dados para análise.
-
-`Python` `APIs` `Dados climáticos` `Séries temporais`
-
-[Explorar o ERA5 Data Collection ↗](https://github.com/Vitor-L-Rocha/Data-ERA5-collection)
-
-## Da pesquisa ao software
-
-No **TenProject, no CEAR/UFPB**, contribuo para uma plataforma de simulação de projetos eólicos offshore:
-
-- **Backend:** desenvolvimento de funcionalidades e APIs com Python e FastAPI.
-- **Dados:** processamento de informações técnicas e geoespaciais com PostgreSQL/PostGIS.
-- **Análise:** aplicação de machine learning a dados energéticos e geração automatizada de relatórios com mapas, gráficos e indicadores.
-- **Infraestrutura:** organização de serviços com Docker Compose e Nginx.
-
-Também desenvolvi rotinas de tratamento de **dados tarifários abertos da ANEEL**, com estudo de tarifas TE/TUSD e modelagem de contas de energia.
-
-## Tecnologias
+## My main stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-111827?style=flat-square&amp;logo=python&amp;logoColor=A3E635" alt="Python" />
@@ -52,21 +43,22 @@ Também desenvolvi rotinas de tratamento de **dados tarifários abertos da ANEEL
   <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&amp;logo=linux&amp;logoColor=FDE68A" alt="Linux" />
 </p>
 
-| Área | Tecnologias com que tenho experiência |
+| Area | Technologies |
 | :--- | :--- |
-| Backend e dados | Python · FastAPI · SQLAlchemy · SQL · PostgreSQL/PostGIS · Pandas · NumPy |
-| IA e visão computacional | Machine learning · TensorFlow/Keras · OpenCV · agentes de IA |
-| Ferramentas e infraestrutura | Git/GitHub · Docker Compose · Linux · Nginx |
+| Backend | Python · FastAPI · SQLAlchemy · SQL |
+| Data and geospatial | PostgreSQL/PostGIS · Pandas · NumPy |
+| AI and computer vision | TensorFlow/Keras · OpenCV · AI agents |
+| Infrastructure | Docker Compose · Nginx · Linux · Git/GitHub |
 
-<details>
-<summary>Além da stack principal</summary>
+## Where I've applied these skills
 
-Minha formação também inclui **C, C++, JavaScript e Verilog/SystemVerilog** — da programação de sistemas à descrição de hardware.
-
-</details>
+- **Research and software development at CEAR/UFPB:** backend features, geospatial data processing, machine learning, and automated reporting for offshore wind simulation through TenProject.
+- **[Basho](https://github.com/basho-team/Basho):** co-created a multi-agent prototype in a team of three at Converge Challenge by TAKO, exploring workflow automation and evidence traceability for R&D and innovation.
+- **[ERA5 Data Collection](https://github.com/Vitor-L-Rocha/Data-ERA5-collection):** built Python scripts to collect climate time series and convert NetCDF data into analysis-ready CSV files.
+- **Energy tariff analysis:** developed routines for processing ANEEL open data, studying TE/TUSD tariffs, and modeling electricity bills.
 
 ---
 
-**Vamos construir algo juntos?** Gosto de conversar sobre backend, IA, agentes e tecnologia aplicada à energia.
+**Let's connect.** I'm happy to talk about backend development, data, AI agents, and technology applied to energy.
 
-📬 [vitorlirarocha@gmail.com](mailto:vitorlirarocha@gmail.com)
+[vitorlirarocha@gmail.com](mailto:vitorlirarocha@gmail.com)
