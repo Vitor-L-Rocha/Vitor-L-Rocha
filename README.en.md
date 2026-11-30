@@ -1,47 +1,38 @@
-<p align="right"><a href="README.md">Português</a> · <strong>English</strong></p>
-
 <img src="assets/header.svg" width="100%" alt="Vitor Lira Rocha — Backend, AI and data. Computer Engineering, UFPB. João Pessoa, Brazil." />
 
 # Hi, I'm Vitor 👋
 
-**I build APIs, work with data, and explore AI systems that help solve real problems.**
+**I build Python APIs, turn raw data into useful information, and apply machine learning to engineering problems.**
 
-I'm a **Computer Engineering undergraduate at UFPB** and a software research and development scholarship holder at **CEAR/UFPB · EMBRAPII Unit**. My experience spans backend development, geospatial data, and machine learning for the energy sector. I'm also interested in AI agents and workflow automation.
+I'm a **Computer Engineering undergraduate at UFPB** and a software research and development scholarship holder at **CEAR/UFPB · EMBRAPII Unit**. My work combines backend development, geospatial data processing, and applied AI, with hands-on experience in the energy sector.
 
 📍 João Pessoa, PB, Brazil · 💬 Native Portuguese and advanced English
 
-[Get in touch](mailto:vitorlirarocha@gmail.com) · [My repositories](https://github.com/Vitor-L-Rocha?tab=repositories)
+[Email](mailto:vitorlirarocha@gmail.com) · [Repositories](https://github.com/Vitor-L-Rocha?tab=repositories)
 
-## What I've been building
+## What I bring to the table
 
-### 🧠 Basho · AI for research and innovation workflows
+### Backend development
+- Develop APIs and application features with **Python, FastAPI, and SQLAlchemy**.
+- Work with **SQL and PostgreSQL**, including **PostGIS** for geospatial information.
+- Connect external data sources and automate data processing and reporting workflows.
 
-I co-created a multi-agent prototype for R&D and innovation management with a **team of three at Converge Challenge by TAKO**. The project brings together automation, evidence traceability, and documentation support for Brazil's Lei do Bem, with an architecture designed to integrate GitHub, Notion, and Google Drive.
+### Data processing and analysis
+- Collect, clean, transform, and analyze technical datasets with **Pandas and NumPy**.
+- Work with **time series, climate data, and geospatial datasets**, including NetCDF-to-CSV conversion.
+- Turn analysis into **maps, charts, indicators, and automated reports**.
 
-`AI agents` `Automation` `Traceability` `Integrations`
+### Applied AI and automation
+- Apply **machine learning** to energy data, with experience using **TensorFlow/Keras and OpenCV**.
+- Explore **AI agents and multi-agent workflows** for research and innovation management.
+- Design automation around **integrations, evidence traceability, and documentation**.
 
-[Explore Basho ↗](https://github.com/basho-team/Basho)
+### Development tools and infrastructure
+- Organize application services with **Docker Compose and Nginx**.
+- Use **Git/GitHub and Linux** in development workflows.
+- Bring a Computer Engineering foundation in **C, C++, JavaScript, and Verilog/SystemVerilog**.
 
-### 🌬️ ERA5 Data Collection · Climate data for analysis
-
-Python scripts for collecting and organizing **ERA5 / Copernicus** reanalysis data. Includes time series collection, historical data extraction, and conversion from NetCDF to CSV to prepare data for analysis.
-
-`Python` `APIs` `Climate data` `Time series`
-
-[Explore ERA5 Data Collection ↗](https://github.com/Vitor-L-Rocha/Data-ERA5-collection)
-
-## From research to software
-
-At **CEAR/UFPB, through TenProject**, I contribute to a platform for simulating offshore wind projects:
-
-- **Backend:** developing features and APIs with Python and FastAPI.
-- **Data:** processing technical and geospatial information with PostgreSQL/PostGIS.
-- **Analysis:** applying machine learning to energy data and automating reports with maps, charts, and indicators.
-- **Infrastructure:** organizing services with Docker Compose and Nginx.
-
-I've also developed routines for processing **ANEEL's open electricity tariff data**, studying TE/TUSD tariffs and electricity bill modeling.
-
-## Technologies
+## My main stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-111827?style=flat-square&amp;logo=python&amp;logoColor=A3E635" alt="Python" />
@@ -52,21 +43,22 @@ I've also developed routines for processing **ANEEL's open electricity tariff da
   <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&amp;logo=linux&amp;logoColor=FDE68A" alt="Linux" />
 </p>
 
-| Area | Technologies I've worked with |
+| Area | Technologies |
 | :--- | :--- |
-| Backend and data | Python · FastAPI · SQLAlchemy · SQL · PostgreSQL/PostGIS · Pandas · NumPy |
-| AI and computer vision | Machine learning · TensorFlow/Keras · OpenCV · AI agents |
-| Tools and infrastructure | Git/GitHub · Docker Compose · Linux · Nginx |
+| Backend | Python · FastAPI · SQLAlchemy · SQL |
+| Data and geospatial | PostgreSQL/PostGIS · Pandas · NumPy |
+| AI and computer vision | TensorFlow/Keras · OpenCV · AI agents |
+| Infrastructure | Docker Compose · Nginx · Linux · Git/GitHub |
 
-<details>
-<summary>Beyond my main stack</summary>
+## Where I've applied these skills
 
-My studies also include **C, C++, JavaScript, and Verilog/SystemVerilog**, spanning systems programming and hardware description.
-
-</details>
+- **Research and software development at CEAR/UFPB:** backend features, geospatial data processing, machine learning, and automated reporting for offshore wind simulation through TenProject.
+- **[Basho](https://github.com/basho-team/Basho):** co-created a multi-agent prototype in a team of three at Converge Challenge by TAKO, exploring workflow automation and evidence traceability for R&D and innovation.
+- **[ERA5 Data Collection](https://github.com/Vitor-L-Rocha/Data-ERA5-collection):** built Python scripts to collect climate time series and convert NetCDF data into analysis-ready CSV files.
+- **Energy tariff analysis:** developed routines for processing ANEEL open data, studying TE/TUSD tariffs, and modeling electricity bills.
 
 ---
 
-**Want to build something together?** I'm happy to talk about backend, AI, agents, and technology for the energy sector.
+**Let's connect.** I'm happy to talk about backend development, data, AI agents, and technology applied to energy.
 
-📬 [vitorlirarocha@gmail.com](mailto:vitorlirarocha@gmail.com)
+[vitorlirarocha@gmail.com](mailto:vitorlirarocha@gmail.com)
